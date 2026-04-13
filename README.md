@@ -1,1 +1,44 @@
-# vacanta
+
+## Vacanta Praga Iunie 12-26/28
+
+Plan de vacanta spre Praga, facut cu masina.
+
+## Plan general
+- Vineri 12 - plecare din Iasi, trecere prin Bacau, destinatie Miercurea Ciuc
+- Sambata 13 - plecare din MC, destinatie Timisoara
+- Duminica 14 - plecare din Timisoara, dest Bratislava
+- Marti 16 - plecare din Bratislava, trecere prin Viena, dest Praga
+- Marti 23 - plecare din Praga, dest Cracovia
+- Joi 25 - plecare din Cracovia, dest Oradea
+- Vineri 26 - plecare din Oradea, dest Sovata
+- Sambata 27 - plecare din Sovata, dest Lacu Rosu
+- Duminica 28 - plecare din Lacu Rosu, trecere prin Bacau, destinatie Iasi
+
+
+## Buget
+
+### Motorina
+
+3300 km * 5.5 l / 100km * 12 RON/l = 2178 RON -> rotunjit la 2200
+
+
+### Cazari
+
+Preturile sunt pentru 4 persoane si toata sederea
+
+- Miercurea Ciuc (o noapte): [250](https://www.booking.com/hotel/ro/hidden-apartment.html?label=gen173nr-10CAEoggI46AdIM1gEaMABiAEBmAEzuAEXyAEP2AED6AEB-AEBiAIBqAIBuAKxnPTOBsACAdICJGI5ODE3MTlmLWQ0ZjYtNDlhNy1iN2Q5LWQzNWFkM2NjZmY0NNgCAeACAQ&sid=6a6fa37b74acfe7450c86ccae7ae6244&all_sr_blocks=706938201_295502753_4_0_0&checkin=2026-06-12&checkout=2026-06-13&dest_id=-1164036&dest_type=city&dist=0&group_adults=4&group_children=0&hapos=4&highlighted_blocks=706938201_295502753_4_0_0&hpos=4&matching_block_id=706938201_295502753_4_0_0&no_rooms=1&req_adults=4&req_children=0&room1=A%2CA%2CA%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=706938201_295502753_4_0_0__24800&srepoch=1776097779&type=total&ucfs=1&) - [400](https://www.booking.com/hotel/ro/siesta-panzio.html?label=gen173nr-10CAEoggI46AdIM1gEaMABiAEBmAEzuAEXyAEP2AED6AEB-AEBiAIBqAIBuAKxnPTOBsACAdICJGI5ODE3MTlmLWQ0ZjYtNDlhNy1iN2Q5LWQzNWFkM2NjZmY0NNgCAeACAQ&ucfs=1&arphpl=1&checkin=2026-06-12&checkout=2026-06-13&dest_id=-1164036&dest_type=city&group_adults=4&req_adults=4&no_rooms=1&group_children=0&req_children=0&hpos=25&hapos=25&sr_order=popularity&srepoch=1776098388&all_sr_blocks=88971301_373567979_4_0_0&highlighted_blocks=88971301_373567979_4_0_0&matching_block_id=88971301_373567979_4_0_0&sr_pri_blocks=88971301_373567979_4_0_0__40000&from=searchresults) de lei
+- Timisoara (o noapte): [350](https://www.booking.com/hotel/ro/citadel-apartments.html?label=gen173nr-10CAEoggI46AdIM1gEaMABiAEBmAEzuAEXyAEP2AED6AEB-AEBiAIBqAIBuAKxnPTOBsACAdICJGI5ODE3MTlmLWQ0ZjYtNDlhNy1iN2Q5LWQzNWFkM2NjZmY0NNgCAeACAQ&sid=6a6fa37b74acfe7450c86ccae7ae6244&all_sr_blocks=1098549001_410795347_4_2_0_1341272&checkin=2026-06-13&checkout=2026-06-14&dest_id=-1172411&dest_type=city&dist=0&group_adults=4&group_children=0&hapos=27&highlighted_blocks=1098549001_410795347_4_2_0_1341272&hpos=2&matching_block_id=1098549001_410795347_4_2_0_1341272&no_rooms=1&req_adults=4&req_children=0&room1=A%2CA%2CA%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1098549001_410795347_4_2_0_1341272_34604&srepoch=1776098621&type=total&ucfs=1&) - [600](https://www.booking.com/hotel/ro/bio-guesthouse.html?label=gen173nr-10CAEoggI46AdIM1gEaMABiAEBmAEzuAEXyAEP2AED6AEB-AEBiAIBqAIBuAKxnPTOBsACAdICJGI5ODE3MTlmLWQ0ZjYtNDlhNy1iN2Q5LWQzNWFkM2NjZmY0NNgCAeACAQ&sid=6a6fa37b74acfe7450c86ccae7ae6244&all_sr_blocks=270334206_195421058_6_0_0&checkin=2026-06-13&checkout=2026-06-14&dest_id=-1172411&dest_type=city&dist=0&group_adults=4&group_children=0&hapos=5&highlighted_blocks=270334206_195421058_6_0_0&hpos=5&matching_block_id=270334206_195421058_6_0_0&nflt=price%3DRON-580-630-1&no_rooms=1&req_adults=4&req_children=0&room1=A%2CA%2CA%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=270334206_195421058_6_0_0__59000&srepoch=1776098804&type=total&ucfs=1&) de lei - Optiune buna la [404](https://www.booking.com/hotel/ro/apartament-lili.html?label=gen173nr-10CAEoggI46AdIM1gEaMABiAEBmAEzuAEXyAEP2AED6AEB-AEBiAIBqAIBuAKxnPTOBsACAdICJGI5ODE3MTlmLWQ0ZjYtNDlhNy1iN2Q5LWQzNWFkM2NjZmY0NNgCAeACAQ&sid=6a6fa37b74acfe7450c86ccae7ae6244&all_sr_blocks=812719301_350228868_4_32_0&checkin=2026-06-13&checkout=2026-06-14&dest_id=-1172411&dest_type=city&dist=0&group_adults=4&group_children=0&hapos=34&highlighted_blocks=812719301_350228868_4_32_0&hpos=9&matching_block_id=812719301_350228868_4_32_0&no_rooms=1&req_adults=4&req_children=0&room1=A%2CA%2CA%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=812719301_350228868_4_32_0__40392&srepoch=1776098621&type=total&ucfs=1&)
+- Bratislava (2 nopti): [1100](https://www.booking.com/hotel/sk/best-location.html?label=gen173nr-10CAEoggI46AdIM1gEaMABiAEBmAEzuAEXyAEP2AED6AEB-AEBiAIBqAIBuAKxnPTOBsACAdICJGI5ODE3MTlmLWQ0ZjYtNDlhNy1iN2Q5LWQzNWFkM2NjZmY0NNgCAeACAQ&ucfs=1&arphpl=1&checkin=2026-06-14&checkout=2026-06-16&dest_id=-840999&dest_type=city&group_adults=4&req_adults=4&no_rooms=2&group_children=0&req_children=0&hpos=11&hapos=11&sr_order=popularity&srepoch=1776098948&all_sr_blocks=370672502_119752218_4_0_0_213830&highlighted_blocks=370672502_119752218_4_0_0_213830&matching_block_id=370672502_119752218_4_0_0_213830&sr_pri_blocks=370672502_119752218_4_0_0_213830_21224&from=searchresults) - [1600](https://www.booking.com/hotel/sk/antares.html?label=gen173nr-10CAEoggI46AdIM1gEaMABiAEBmAEzuAEXyAEP2AED6AEB-AEBiAIBqAIBuAKxnPTOBsACAdICJGI5ODE3MTlmLWQ0ZjYtNDlhNy1iN2Q5LWQzNWFkM2NjZmY0NNgCAeACAQ&sid=6a6fa37b74acfe7450c86ccae7ae6244&all_sr_blocks=2403501_356255537_2_2_0%2C2403501_356255537_2_2_0&checkin=2026-06-14&checkout=2026-06-16&dest_id=-840999&dest_type=city&dist=0&group_adults=4&group_children=0&hapos=1&highlighted_blocks=2403501_356255537_2_2_0%2C2403501_356255537_2_2_0&hpos=1&matching_block_id=2403501_356255537_2_2_0&nflt=price%3DRON-750-900-1&no_rooms=2&req_adults=4&req_children=0&room1=A%2CA&room2=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=2403501_356255537_2_2_0__16271%2C2403501_356255537_2_2_0__16271&srepoch=1776099166&type=total&ucfs=1&) de lei
+- Praga (7 nopti): [4500](https://www.booking.com/hotel/cz/residence-mozaika.html?label=gen173nr-10CAEoggI46AdIM1gEaMABiAEBmAEzuAEXyAEP2AED6AEB-AEBiAIBqAIBuAKxnPTOBsACAdICJGI5ODE3MTlmLWQ0ZjYtNDlhNy1iN2Q5LWQzNWFkM2NjZmY0NNgCAeACAQ&sid=6a6fa37b74acfe7450c86ccae7ae6244&all_sr_blocks=1161398801_388830467_4_0_0_512270&checkin=2026-06-16&checkout=2026-06-23&dest_id=-553173&dest_type=city&dist=0&group_adults=4&group_children=0&hapos=28&highlighted_blocks=1161398801_388830467_4_0_0_512270&hpos=3&matching_block_id=1161398801_388830467_4_0_0_512270&no_rooms=2&req_adults=4&req_children=0&room1=A%2CA&room2=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1161398801_388830467_4_0_0_512270_87410&srepoch=1776099433&type=total&ucfs=1&) - [6000](https://www.booking.com/hotel/cz/ariston.html?label=gen173nr-10CAEoggI46AdIM1gEaMABiAEBmAEzuAEXyAEP2AED6AEB-AEBiAIBqAIBuAKxnPTOBsACAdICJGI5ODE3MTlmLWQ0ZjYtNDlhNy1iN2Q5LWQzNWFkM2NjZmY0NNgCAeACAQ&sid=6a6fa37b74acfe7450c86ccae7ae6244&all_sr_blocks=7737602_89028200_0_1_0_694584%2C7737602_89028200_0_1_0_694584&checkin=2026-06-16&checkout=2026-06-23&dest_id=-553173&dest_type=city&dist=0&group_adults=4&group_children=0&hapos=9&highlighted_blocks=7737602_89028200_0_1_0_694584%2C7737602_89028200_0_1_0_694584&hpos=9&matching_block_id=7737602_89028200_0_1_0_694584&nflt=ht_id%3D204&no_rooms=2&req_adults=4&req_children=0&room1=A%2CA&room2=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=7737602_89028200_0_1_0_694584_59740%2C7737602_89028200_0_1_0_694584_59740&srepoch=1776099683&type=total&ucfs=1&)
+- Cracovia (2 nopti): [700](https://www.booking.com/hotel/pl/krolewska-krakow.html?label=gen173nr-10CAEoggI46AdIM1gEaMABiAEBmAEzuAEXyAEP2AED6AEB-AEBiAIBqAIBuAKxnPTOBsACAdICJGI5ODE3MTlmLWQ0ZjYtNDlhNy1iN2Q5LWQzNWFkM2NjZmY0NNgCAeACAQ&sid=6a6fa37b74acfe7450c86ccae7ae6244&all_sr_blocks=1353194201_407647202_4_0_0&checkin=2026-06-23&checkout=2026-06-25&dest_id=-510625&dest_type=city&dist=0&group_adults=4&group_children=0&hapos=31&highlighted_blocks=1353194201_407647202_4_0_0&hpos=6&matching_block_id=1353194201_407647202_4_0_0&nflt=price%3DRON-min-400-1&no_rooms=2&req_adults=4&req_children=0&room1=A%2CA&room2=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=1353194201_407647202_4_0_0__59800&srepoch=1776099931&type=total&ucfs=1&) - [900 sau 1000](https://www.booking.com/hotel/pl/kazimierz-friendhouse-apartments.html?label=gen173nr-10CAEoggI46AdIM1gEaMABiAEBmAEzuAEXyAEP2AED6AEB-AEBiAIBqAIBuAKxnPTOBsACAdICJGI5ODE3MTlmLWQ0ZjYtNDlhNy1iN2Q5LWQzNWFkM2NjZmY0NNgCAeACAQ&sid=6a6fa37b74acfe7450c86ccae7ae6244&all_sr_blocks=177410401_90946414_4_0_0&checkin=2026-06-23&checkout=2026-06-25&dest_id=-510625&dest_type=city&dist=0&group_adults=4&group_children=0&hapos=19&highlighted_blocks=177410401_90946414_4_0_0&hpos=19&matching_block_id=177410401_90946414_4_0_0&no_rooms=2&req_adults=4&req_children=0&room1=A%2CA&room2=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=177410401_90946414_4_0_0__73950&srepoch=1776099817&type=total&ucfs=1&)
+- Oradea (o noapte): 250 - 500
+- Sovata (o noapte): 300 - 600
+- Lacu Rosu (o noapte): 400 - 600
+
+#### Total Cazari
+
+Minimum: 7850 lei
+Maximum: 11300 lei
+
+Medie Asteptata: 9000 de lei
+
